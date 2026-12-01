@@ -63,7 +63,7 @@ The data layer is the part of this project I care about most. Summary (details i
 | Automated tests | **1,522** pytest · **774** Jest (mobile, 96 suites) · **203** Vitest + Playwright E2E (web) |
 | Code | **~220k lines** (Python + TypeScript, including tests) |
 | Interfaces | **40** web pages · **62** mobile screens |
-| Documented decisions | **46 ADRs** — [10 selected here](docs/adr/README.md) (Portuguese) |
+| Documented decisions | **74 ADRs** — [10 selected here](docs/adr/README.md) (Portuguese) |
 
 ---
 

@@ -1,6 +1,6 @@
 # Architecture Decision Records (ADRs)
 
-Esta pasta reúne uma **seleção de 10 ADRs** dentre os **46** registrados no projeto real. Eles foram
+Esta pasta reúne uma **seleção de 10 ADRs** dentre os **74** registrados no projeto real. Eles foram
 reescritos para leitura externa (formato MADR enxuto, dados do cliente anonimizados), sem alterar a
 substância técnica: os números citados vêm dos registros originais.
 

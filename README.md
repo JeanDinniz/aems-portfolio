@@ -64,7 +64,7 @@ O que mais me interessa neste projeto é a camada de dados. Resumo (detalhes em 
 | Testes automatizados | **1.522** pytest · **774** Jest (mobile, 96 suítes) · **203** Vitest + E2E Playwright (web) |
 | Código | **~220 mil linhas** (Python + TypeScript, incluindo testes) |
 | Interfaces | **40** páginas web · **62** telas mobile |
-| Decisões documentadas | **46 ADRs** — [10 selecionados aqui](docs/adr/README.md) |
+| Decisões documentadas | **74 ADRs** — [10 selecionados aqui](docs/adr/README.md) |
 
 ---
 
